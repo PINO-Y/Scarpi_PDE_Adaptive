@@ -12,9 +12,6 @@ includes a single-tail SOE comparison.
 
 ## Run an experiment
 
-Open a script in MATLAB, edit its **Parameters** section as needed, and run the
-entire script.
-
 | Script | Experiment |
 | --- | --- |
 | [experiment_ode.m](experiments/experiment_ode.m) | Manufactured stiff ODE: convergence and compression comparisons |
