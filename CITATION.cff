@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript listed below."
+type: software
+title: "Convolution Quadrature with Adaptive History Compression"
+authors:
+  - family-names: Yuan
+    given-names: Pu
+  - family-names: Zegeling
+    given-names: Paul
+repository-code: "https://github.com/PINO-Y/Scarpi_PDE_Adaptive"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: >-
+    Convolution Quadrature with Adaptive History Compression for Variable-Order
+    Fractional Reaction–Diffusion Equations
+  authors:
+    - family-names: Yuan
+      given-names: Pu
+    - family-names: Zegeling
+      given-names: Paul
+  year: 2026

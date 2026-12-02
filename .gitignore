@@ -1,0 +1,18 @@
+# Publish source and documentation. Each entry generates its own output/ files.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/src/
+!/experiments/
+
+# Generated experiment results at any depth.
+output/
+
+# MATLAB/editor/cloud metadata, including inside source folders.
+**/.MATLABDriveTag
+**/*.asv
+**/*~
+**/.DS_Store
+**/Thumbs.db
