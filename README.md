@@ -9,10 +9,6 @@ memory. The experiments compare full-history evaluation (BE-FH) with adaptive
 blockwise sum-of-exponentials (SOE) compression. The stiff ODE experiment also
 includes a single-tail SOE comparison.
 
-## Requirements
-
-Tested with MATLAB R2026a Update 5 on Windows. The paper experiments use base
-MATLAB. The optional `*_vpa*` inversion routines require Symbolic Math Toolbox.
 
 ## Run an experiment
 
